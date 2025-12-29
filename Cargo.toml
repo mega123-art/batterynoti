@@ -1,0 +1,9 @@
+[package]
+name = "batterynoti"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+battery = "0.7.0"
+notify-rust = "4.0"
+tokio = { version = "1.0", features = ["full"] }
